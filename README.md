@@ -8,7 +8,7 @@ Designer and developer in Kathmandu, Nepal. I design things, then build them: we
 
 - **[KeyLayer](https://github.com/Nirajsaud/KeyLayer)**: a keyboard remapper for Windows that gives each keyboard its own shortcuts. C# and .NET. [Case study](https://nirajsaud.com.np/work/keylayer/story)
 - **[Whack-a-Zuzu](https://github.com/Nirajsaud/whack-a-zuzu)**: a 60-second whack-a-mole game with every sound made in code. JavaScript. [Play it](https://nirajsaud.github.io/whack-a-zuzu/)
-- **[Game Bot](https://nirajsaud.com.np/work/game-bot/story)**: a pocket robot pet with moods and seven one-touch games. ESP32-C3 and C++.
+- **[Game Bot](https://github.com/Nirajsaud/Game-Bot)**: a pocket robot pet with moods and seven one-touch games. ESP32-C3 and C++. [Case study](https://nirajsaud.com.np/work/game-bot/story)
 - **[Selvara](https://nirajsaud.com.np/work/selvara/story)**: the brand, online store and admin for a concept clothing label. Node.js, Express and SQLite. [Live demo](https://selvara.onrender.com)
 
 ## Written down
